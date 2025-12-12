@@ -71,7 +71,7 @@ python3 manage.py runserver 0.0.0.0:8000
 It will generate an ip address copy ip and paste it on the browser.
 
 
-Class-Manager Project by Didin `<127.0.0.1:8000>`
+Class-Manager Project by Vipin `<127.0.0.1:8000>`
 
 <div align="center">
 <img src="img/local-img1.png" alt="Logo" height="500%" width="100%">
@@ -113,7 +113,7 @@ sudo apt-get update
 **Step 3: clone the repository**
 
 ```bash
-git clone https://github.com/didin8080/Class-manager.git
+git clone https://github.com/vipinchandran-pkd/Class-Manager-Project.git
 ```
 
 **Step 4: Install python**
@@ -278,7 +278,7 @@ sudo apt-get update
 **Step 12: clone the repository**
 
 ```bash
-git clone https://github.com/didin8080/Class-manager.git
+git clone https://github.com/vipinchandran-pkd/Class-Manager-Project.git
 ```
 
 
@@ -480,7 +480,7 @@ pipeline {
         }
        stage('Checkout from GitHub') {
             steps {
-                git branch: 'main', url: 'https://github.com/didin2003/Class-manager.git'
+                git branch: 'main', url: 'https://github.com/vipinchandran-pkd/Class-Manager-Project.git'
                 script {
                     def hash = sh(script: "git rev-parse --short HEAD", returnStdout: true).trim()
                     def timestamp = new Date().format('yyyyMMddHHmmss')
@@ -534,7 +534,7 @@ pipeline {
                              set -e
                              cd /home/ubuntu
                              rm -rf Class-manager || true
-                             git clone https://github.com/didin2003/Class-manager.git
+                             git clone https://github.com/vipinchandran-pkd/Class-Manager-Project.git
                              cd Class-manager
                              git pull origin main
                              docker build -t ${IMAGE_FULL_NAME}:${IMAGE_VERSION} .
@@ -1051,7 +1051,7 @@ eksctl create nodegroup --cluster class-cluster --region eu-north-1 --name node2
 
 ```bash
   kubectl create secret docker-registry regcred \
-  --docker-username=didin8080 \
+  --docker-username=Vipinchandran97\
   --docker-password=<Dockerhub token> \
   --docker-email=<dockerhub email> \
   -n default
@@ -1242,5 +1242,5 @@ Copy and paste it on terminal.
 <p align="center">Application deployed on kubernetes</p>
 </div>
 
-### Major things that you wnat to edit in this project .Goto `lapzone/settings.py` on `ALLOWED_HOSTS` provide your `Dns link` of node instance and save it. Push to Github
+### Major things that you wnat to edit in this project .Goto `Class-Manager-Project/settings.py` on `ALLOWED_HOSTS` provide your `Dns link` of node instance and save it. Push to Github
 ### Rebuild the Jenkins
