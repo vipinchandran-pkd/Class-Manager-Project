@@ -9,7 +9,7 @@
 **Step 1: clone the repository**
 
 ```bash
-git clone https://github.com/didin8080/Class-manager.git
+git clone https://github.com/vipinchandran-pkd/Class-Manager-Project.git
 ```
 
 **Step 2:Test it locally**
@@ -470,7 +470,7 @@ pipeline {
         SCANNER_HOME = tool 'sonar-scanner'
         DOCKER_REGISTRY = 'didin8080'
         IMAGE_NAME = "class-manager"
-        IMAGE_FULL_NAME = "didin8080/class-manager"
+        IMAGE_FULL_NAME = "vipin007/class-manager"
     }
     stages {
         stage('Clean Workspace') {
@@ -622,7 +622,7 @@ EOF
                 </body>
                 </html>
             """,
-            to: 'didinpg8080@gmail.com',
+            to: 'vipinchandran31@gmail.com',
             mimeType: 'text/html',
             attachmentsPattern: 'trivy.txt'
         }
@@ -1091,7 +1091,7 @@ spec:
     spec:
       containers:
         - name: class-container
-          image: didin8080/class-manager:latest
+          image: vipin007/class-manager:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8000
